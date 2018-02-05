@@ -2,12 +2,12 @@
 
 TODO: explore the references in wikipedia articles that are related to AI and education
 - https://en.wikipedia.org/wiki/Adaptive_learning
-TODO: explore deep learning or neural network applications to education
+TODO: explore deep learning or neural network applications to education  
 (TODO: explore the IEEE database further)
 
 ### Week 6 2018
-TODO: revise annotated bibliography (second draft) and put it into this wiki
-TODO: first draft of literature review
+TODO: revise annotated bibliography (second draft) and put it into this wiki  
+TODO: first draft of literature review  
 TODO: second iteration of research problem and brainstorming of a product that can be derived from this research problem
 
 ### Week 5-6 2018
