@@ -6,8 +6,9 @@ TODO: explore deep learning or neural network applications to education
 (TODO: explore the IEEE database further)
 
 ### Week 6 2018
-TODO: revise annotated bibliography and put it into this wiki
-TODO: 
+TODO: revise annotated bibliography (second draft) and put it into this wiki
+TODO: first draft of literature review
+TODO: second iteration of research problem and brainstorming of a product that can be derived from this research problem
 
 ### Week 5-6 2018
 * made this repo
@@ -24,3 +25,7 @@ TODO:
   * ERIC: "education AND technology AND review" in the abstract field
   * ACM: "education technology review" in the abstract field
   * ACM: "AI AND education" in the abstract field
+
+### First Iteration of Research Problem
+* How can reinforcement learning (RL) be applied to education? Can we create useful models of students using RL?
+* Can RL be applied to learning-by-teaching?
