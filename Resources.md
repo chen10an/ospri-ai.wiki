@@ -1,6 +1,6 @@
 ## Duke Library
 * [Education Guide](https://guides.library.duke.edu/education)
-* [Computer Science Guide](https://guides.library.duke.edu/education)
+* [Computer Science Guide](https://guides.library.duke.edu/cs)
 
 These guides directed me to some useful databases; I have chosen to focus on the following databases:
 
