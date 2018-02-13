@@ -1,3 +1,9 @@
+## Platforms for AI Algorithm Experimentation
+* [Microsoft's Project Malmo](https://github.com/Microsoft/malmo): built on top of Minecraft
+* [DeepMind Lab](https://github.com/deepmind/lab)
+* [OpenAI Platforms](https://openai.com/systems/)
+* [Facebook's ELF](https://github.com/facebookresearch/ELF)
+
 ## Duke Library
 * [Education Guide](https://guides.library.duke.edu/education)
 * [Computer Science Guide](https://guides.library.duke.edu/cs)
